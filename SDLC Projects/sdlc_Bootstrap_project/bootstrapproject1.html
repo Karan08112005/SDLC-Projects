@@ -1,0 +1,184 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<body>
+  <nav class="navbar navbar-expand-sm navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="" >Logo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">
+              <img src="buildings.svg" alt="">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">
+              <img src="chat.svg" alt="">AboutUs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="bslogin.html">
+              <img src="person-circle.svg" alt="">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="bsregister.html">
+              <img src="substack.svg" alt="">Register</a>
+          </li>
+        </ul>
+        <!-- Right Side Contact Button -->
+        <div class="d-flex ms-auto">
+          <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <img src="phone.svg" alt=""> Contact
+          </button>
+        </div>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <form>
+                  <div class="mb-3 mt-3">
+                    <label>Email</label>
+                    <input type="email" class="form-control" placeholder="Enter Email"/>
+                  </div>
+                  <div class="mb-3">
+                    <label>Password</label>
+                    <input type="password" class="form-control" placeholder="Enter Password"/>
+                  </div>
+                  <div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                  </div>
+                </form>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Save changes</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="bmwflex1.jpg" height="600" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="bmwflex2.jpg" height="600" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="bmwflex3.jpg" height="600" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <center><h2>SEGMENTS</h2></center>
+
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw1.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW M8</h5>
+            <p class="card-text">High-performance luxury coupe.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw2.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW M5</h5>
+            <p class="card-text">High-performance luxury sedan.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw3.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW X1</h5>
+            <p class="card-text">Compact luxury SUV with versatile space.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw4.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW I4</h5>
+            <p class="card-text">Luxury EV sedan</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Second Row of Cards -->
+    <div class="row mt-4">
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw bike1.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW S1000RR</h5>
+            <p class="card-text">High-performance sportbike with advanced technology.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw bike2.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW CAFE RACER</h5>
+            <p class="card-text">Stylish cafe racer with retro design and modern performance.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw bike3.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW GS450</h5>
+            <p class="card-text">Premium adventure bike with off-road capabilities.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="bmw bike4.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BMW R18</h5>
+            <p class="card-text">Classic cruiser with a powerful engine and timeless design.</p>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>

@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(13,12,12);
+}
+.img{
+    display: flex;
+    flex-direction: row;
+    padding: 0px;
+    gap: 15px;
+    margin: 50px 50px 50px;
+    flex-wrap: wrap;
+}
+.img h1{
+    color: aliceblue;
+    height: 100px;
+    text-align: center;
+}
+.img1 img{
+    height: 300px;
+}
+.img2 img{
+    margin-top: 22px;
+    height: 155px;
+}
+.img1 h1{
+    background-color: rgb(159,228,9);
+    align-items: center;
+    align-content: center;
+}
+.img2 h1{
+    background-color: rgb(243,43,8);
+    align-content: center;
+    height: 240px;
+}
+.img3 h1{
+    background-color: rgb(180,183,23);
+    align-content: center;
+}
+.img4 h1{
+    background-color: orange;
+    align-content: center;
+}
+#class{
+    background-color: rgb(18,172,228);
+}
